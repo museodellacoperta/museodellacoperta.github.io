@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Museo della Coperta Abruzzese</title>
+  <meta name="description" content="Museo della Coperta Abruzzese, Taranta Peligna. Associazione culturale per l'arte contemporanea e il patrimonio della lana: la coperta abruzzese, la transumanza, il saper fare delle donne, le residenze artistiche.">
+  <meta name="theme-color" content="#0b0c0a">
+  <meta property="og:title" content="Museo della Coperta Abruzzese">
+  <meta property="og:description" content="Arte contemporanea e patrimonio della coperta abruzzese: la coperta, la transumanza, le residenze artistiche.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/og.png">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="it" href="?lang=it">
+  <link rel="alternate" hreflang="en" href="?lang=en">
+  <link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="module" src="assets/js/main.js"></script>
+</head>
+<body>
+  <a class="salta" href="#contenuto" data-i18n="ui.salta">Vai al contenuto</a>
+
+  <!-- apertura: il telaio "trova" la posizione, come nel riferimento -->
+  <div id="apertura" aria-hidden="true">
+    <svg class="apertura-anello" viewBox="0 0 150 150"><circle cx="75" cy="75" r="71" /><circle class="arco" cx="75" cy="75" r="71" /></svg>
+    <p class="apertura-coord">X 000 Y 000</p>
+  </div>
+
+  <!-- cursore a mirino: due fili, ordito verticale e trama orizzontale -->
+
+  <header class="testata">
+    <a class="marchio" href="#mostra" data-i18n-attr="aria-label:ui.home" aria-label="Museo della Coperta Abruzzese, torna all'inizio">
+      <svg class="marchio-segno" viewBox="0 0 56 56" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.5"><path d="m28 2 10 10-10 10-10-10zM28 34l10 10-10 10-10-10zM2 28l10-10 10 10-10 10zm32 0 10-10 10 10-10 10z"/><path d="m15 15 13 1 13-1-1 13 1 13-13-1-13 1 1-13zM18 28l10-10 10 10-10 10z"/><path d="m24 28 4-4 4 4-4 4z" fill="currentColor"/></g></svg>
+      <span>Museo della<br>Coperta Abruzzese</span>
+    </a>
+    <nav class="menu" id="menu" aria-label="Menu" data-i18n-attr="aria-label:ui.menu">
+      <a href="museo.html" data-i18n="nav.museo">Museo</a>
+      <a href="coperte.html" data-i18n="nav.collezione">Collezione</a>
+      <a href="saperi.html" data-i18n="nav.saperi">Donne e saperi</a>
+      <a href="arte.html" data-i18n="nav.arte">Arte e residenze</a>
+      <a href="#laboratorio" data-i18n="nav.lab">Lab</a>
+      <a href="#visita" data-i18n="nav.visita">Visita</a>
+    </nav>
+    <div class="testata-destra">
+      <div class="lingue" role="group" aria-label="Lingua / Language">
+        <button type="button" data-lingua="it" aria-pressed="true">IT</button>
+        <button type="button" data-lingua="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="menu-apri" type="button" aria-expanded="false" aria-controls="menu" data-i18n-attr="aria-label:ui.apriMenu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="contenuto">
+
+    <!-- 00: le coperte in sala -->
+    <section id="mostra" class="eroe" aria-roledescription="carosello" data-i18n-attr="aria-label:eroe.etichetta" aria-label="Coperte in sala">
+      <div class="luci" aria-hidden="true" data-luci><i class="l1"></i><i class="l2"></i><i class="l3"></i></div>
+      <header class="eroe-testa">
+        <h1 class="eroe-istituzione" data-i18n="eroe.h1">Museo della Coperta Abruzzese</h1>
+        <p class="eroe-lead" data-i18n="eroe.lead">Un saper fare nato lungo i tratturi della transumanza e tramandato di donna in donna. Custodiamo coperte, telai e voci delle lavoranti, li apriamo all'arte contemporanea e lavoriamo per candidare la coperta abruzzese a patrimonio culturale immateriale UNESCO.</p>
+      </header>
+      <div class="eroe-palco">
+        <p class="eroe-titolo" aria-hidden="true" data-titolo>Angeli</p>
+        <div class="eroe-opera" data-opera>
+          <div class="vetrina" data-vetrina-eroe data-modo="coperta" tabindex="0" data-i18n-attr="aria-label:eroe.vetrina" aria-label="Coperta in 3D. Trascina per girarla.">
+            <figure class="vista-foto" data-vista-foto hidden>
+              <img src="assets/img/foto/coperta-angeli.webp" width="1496" height="1496" alt="" data-foto-originale>
+              <figcaption data-foto-didascalia></figcaption>
+            </figure>
+          </div>
+        </div>
+        <button class="freccia freccia-sx" type="button" data-prec data-i18n-attr="aria-label:eroe.prec" aria-label="Coperta precedente">&#8592;</button>
+        <button class="freccia freccia-dx" type="button" data-succ data-i18n-attr="aria-label:eroe.succ" aria-label="Coperta successiva">&#8594;</button>
+      </div>
+      <p class="sr-solo" aria-live="polite" data-didascalia></p>
+      <div class="eroe-comandi">
+        <div class="modi" role="group" data-i18n-attr="aria-label:eroe.modi" aria-label="Modalità di visione">
+          <button type="button" class="modo" data-modo="coperta" aria-pressed="true" data-i18n="eroe.m1">Coperta 3D</button>
+          <button type="button" class="modo" data-modo="foto" aria-pressed="false" data-i18n="eroe.m2">Foto originale</button>
+          <button type="button" class="modo" data-modo="scultura" aria-pressed="false" data-i18n="eroe.m3">Dalla foto alla scultura</button>
+        </div>
+        <div class="azioni">
+          <div class="facce" data-facce role="group" aria-label="Le due facce della coperta" data-i18n-attr="aria-label:fc.gruppo">
+            <button type="button" class="faccia" data-faccia="1" aria-pressed="true"><canvas width="44" height="44" data-miniatura="1" aria-hidden="true"></canvas><span data-i18n="fc.f1">Faccia 1</span></button>
+            <button type="button" class="faccia" data-faccia="2" aria-pressed="false"><canvas width="44" height="44" data-miniatura="2" aria-hidden="true"></canvas><span data-i18n="fc.f2">Faccia 2</span></button>
+            <button type="button" class="faccia-gira" data-gira-eroe><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="fc.gira">Mostra l'altra faccia</span></button>
+          </div>
+          <a class="bottone-piccolo" href="#laboratorio" data-tessi data-i18n="eroe.tessi">Tessila nel laboratorio</a>
+        </div>
+          <p class="facce-nota" data-facce-nota data-i18n="fc.nota">Nelle coperte a due facce, girando il tessuto il motivo diventa fondo e il fondo diventa motivo.</p>
+        <div class="scultura-controllo" data-controllo-scultura hidden>
+          <label for="progresso-scultura" data-i18n="eroe.prog">Dalla superficie alla scultura</label>
+          <input type="range" id="progresso-scultura" min="0" max="100" step="1" value="100" data-progresso>
+          <div class="tacche"><button type="button" data-valore="0" data-i18n="eroe.t1">Superficie</button><button type="button" data-valore="35" data-i18n="eroe.t2">Rilievo</button><button type="button" data-valore="100" data-i18n="eroe.t3">Scultura</button></div>
+          <p class="nota-scultura tenue" data-nota-scultura>Interpretazione artistica: la foto viene divisa in fasce e campiture lette dal motivo, che si piegano e si aprono nello spazio.</p>
+        </div>
+      </div>
+      <div class="eroe-piede">
+        <div class="eroe-meta">
+          <p class="eroe-tinte-t tenue" data-i18n="eroe.tinte">Colori e piante della tintura tradizionale</p>
+          <ul class="eroe-tinte" data-tinte>
+            <li style="--c: #231F20"><span>Nero</span> corteccia e galle di quercia</li>
+            <li style="--c: #DE3C47"><span>Rosso</span> radici di robbia</li>
+            <li style="--c: #54957B"><span>Verde</span> ginestra, poi guado</li>
+          </ul>
+        </div>
+        <div class="eroe-centro">
+          <p class="eroe-nome" data-nome>Angeli</p>
+          <p class="eroe-nota tenue" data-nota>Coperta reale, dalla fotografia</p>
+          <p class="contatore" aria-hidden="true"><span data-indice>01</span> / <span data-totale>07</span></p>
+        </div>
+        <div class="eroe-destra">
+          <p class="suggerimento" aria-hidden="true" data-suggerimento>Trascina per girarla</p>
+          <p class="eroe-cta"><a class="bottone-accento" href="coperte.html" data-i18n="museo.cta1">Esplora la collezione</a><a class="bottone-piccolo" href="arte.html#programma" data-i18n="museo.cta2">Scopri le residenze</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01: il museo, l'associazione, missione e visione -->
+    <section id="museo-identita" class="sezione identita" aria-labelledby="identita-t">
+      <div class="identita-griglia">
+        <div class="identita-sx">
+          <h2 id="identita-t" data-i18n="id.t">Il museo e l'associazione</h2>
+          <p class="grande" data-i18n="id.p">A Taranta Peligna, il MUCA è il progetto di un'associazione culturale dedicata alle coperte, ai telai e alle persone che hanno dato forma alla manifattura tessile.</p>
+          <p class="due-link"><a href="museo.html" data-i18n="pd.museo">Chi siamo</a><a href="associazione.html" data-i18n="pd.assoc">Associazione e progetti</a></p>
+        </div>
+        <dl class="identita-dx">
+          <div><dt data-i18n="id.m">Missione</dt><dd data-i18n="id.m.p">Raccogliamo manufatti, fotografie e testimonianze. Rendiamo accessibili i motivi, le tecniche e i saperi delle donne che lavoravano la lana e rifinivano le coperte.</dd></div>
+          <div><dt data-i18n="id.v">Visione</dt><dd data-i18n="id.v.p">Apriamo questo patrimonio ad artisti e designer per creare opere, installazioni e ricerca digitale, attraverso il riuso dei materiali e nuove prove tintorie.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 03: percorsi -->
+    <section id="percorsi" class="sezione">
+      <header class="sez-testa">
+        <p class="sez-num">02</p>
+        <h2 data-i18n="perc.titolo">Quattro percorsi</h2>
+        <p class="sez-intro" data-i18n="perc.intro">Dalla collezione ai saperi delle donne, dall'arte al Lab.</p>
+      </header>
+      <div class="sez-corpo">
+        <ul class="percorsi">
+          <li class="percorso">
+            <a href="coperte.html">
+              <figure><img src="assets/img/foto/coperta-rossa-verde.webp" width="1600" height="1597" loading="lazy" decoding="async" data-foto alt="Coperta rossa e verde con rosoni e frange annodate" data-i18n-attr="alt:perc.1.alt"></figure>
+              <span class="percorso-n">01</span>
+              <span class="percorso-t" data-i18n="perc.1.t">La collezione</span>
+              <span class="percorso-p" data-i18n="perc.1.p">Le coperte intere, i motivi, i telai: leggere una tarànta.</span>
+            </a>
+          </li>
+          <li class="percorso">
+            <a href="saperi.html">
+              <figure><img src="assets/img/foto/frange.webp" width="720" height="380" loading="lazy" decoding="async" data-foto alt="Frange annodate in lana viola e verde sul bordo di una coperta" data-i18n-attr="alt:perc.2.alt"></figure>
+              <span class="percorso-n">02</span>
+              <span class="percorso-t" data-i18n="perc.2.t">Donne e saperi</span>
+              <span class="percorso-p" data-i18n="perc.2.p">Rotte, colori e gesti: dai tratturi alle mani delle lavoranti.</span>
+            </a>
+          </li>
+          <li class="percorso">
+            <a href="arte.html">
+              <figure><img src="assets/img/foto/mante-look-03.webp" width="760" height="1140" loading="lazy" decoding="async" data-foto alt="Look in tessuto di coperta rosso e blu con cappuccio, dalla collezione Mantè" data-i18n-attr="alt:perc.4.alt"></figure>
+              <span class="percorso-n">03</span>
+              <span class="percorso-t" data-i18n="perc.4.t">Arte e residenze</span>
+              <span class="percorso-p" data-i18n="perc.4.p">Opere, progetti e il programma di residenza del museo.</span>
+            </a>
+          </li>
+          <li class="percorso">
+            <a href="#laboratorio">
+              <figure><img src="assets/img/foto/dettaglio-telaio.webp" width="960" height="400" loading="lazy" decoding="async" data-foto alt="Coperta rossa con fiori e volute neri, avvolta sul subbio del telaio" data-i18n-attr="alt:perc.3.alt"></figure>
+              <span class="percorso-n">04</span>
+              <span class="percorso-t" data-i18n="perc.3.t">Lab</span>
+              <span class="percorso-p" data-i18n="perc.3.p">Un telaio digitale e uno studio per passare dal motivo all'opera.</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 04: laboratorio -->
+    <section id="laboratorio" class="sezione">
+      <header class="sez-testa">
+        <p class="sez-num">03</p>
+        <h2 data-i18n="lab.titolo">Laboratorio</h2>
+        <p class="sez-intro" data-i18n="lab.intro">Un telaio digitale per capire il damasco: il disegno di una faccia è il fondo dell'altra. Scegli un disegno e due colori, poi gira la coperta.</p>
+      </header>
+      <div class="sez-corpo laboratorio">
+        <div class="vetrina vetrina-lab" data-vetrina-lab tabindex="0" data-i18n-attr="aria-label:eroe.vetrina" aria-label="Coperta in 3D. Trascina per girarla."></div>
+        <form class="comandi" data-comandi>
+          <fieldset>
+            <legend data-i18n="lab.disegno">Disegno</legend>
+            <div class="scelte" data-scelte-disegno></div>
+          </fieldset>
+          <fieldset>
+            <legend data-i18n="lab.colori">Colori</legend>
+            <div class="scelte" data-scelte-colori></div>
+            <p class="tenue piccolo" data-i18n="lab.colori.nota">Le cinque combinazioni della <a href="museo.html">foto d'archivio</a>, con i colori misurati sulle coperte.</p>
+          </fieldset>
+          <div class="tinte-lab">
+            <h3 data-i18n="lab.tinte.t">I colori e le piante</h3>
+            <div data-tinte-lab aria-live="polite"></div>
+            <p class="tenue piccolo" data-i18n="lab.tinte.nota">Le piante sono quelle della tintura tradizionale per ciascun colore. Le coperte non sono ancora state analizzate: il colorante di ogni esemplare resta da accertare.</p>
+          </div>
+          <div class="azioni">
+            <button type="button" class="bottone-accento" data-gira-lab aria-pressed="false">Gira la coperta</button>
+            <button type="button" class="bottone-piccolo" data-scarica data-i18n="lab.scarica">Scarica il disegno</button>
+          </div>
+          <p class="stato-lab" aria-live="polite" data-stato-lab></p>
+          <p class="tenue piccolo" data-i18n="lab.nota">Ricostruzione semplificata. Le coperte vere hanno più fili, più colori e la mano di chi le ha tessute.</p>
+        </form>
+      </div>
+
+      <div class="studio" id="dal-motivo" data-studio>
+        <header class="studio-testa">
+          <h3 data-i18n="st.t">Dal motivo all'opera</h3>
+          <p data-i18n="st.intro">Uno studio per artisti: si parte da un dettaglio fotografato, si prova il motivo nello spazio e si esporta una scheda per il campione fisico. Esempio caricato: il rosone della coperta rossa e verde.</p>
+        </header>
+        <div class="studio-griglia">
+          <form class="studio-comandi" data-studio-comandi>
+            <fieldset>
+              <legend><span class="lav-n">1</span> <span data-i18n="st.f1">Motivo</span></legend>
+              <label class="campo"><span data-i18n="st.fonte">Dettaglio documentato</span>
+                <select name="fonte">
+                  <option value="rosso-verde" data-i18n="st.fonte.rv">Rosone, coperta rossa e verde</option>
+                  <option value="angeli" data-i18n="st.fonte.an">Angeli, coperta della collezione</option>
+                  <option value="gialla" data-i18n="st.fonte.gi">Ottagoni, coperta gialla</option>
+                </select></label>
+              <div class="studio-modulo"><canvas width="220" height="220" data-studio-fonte aria-label="La foto della coperta con il riquadro del modulo" data-i18n-attr="aria-label:st.fonte.alt" role="img"></canvas><canvas width="110" height="110" data-studio-modulo aria-label="Il modulo isolato" data-i18n-attr="aria-label:st.modulo.alt" role="img"></canvas></div>
+              <label class="campo"><span data-i18n="st.x">Posizione orizzontale</span><input type="range" name="x" min="0.05" max="0.95" step="0.005"></label>
+              <label class="campo"><span data-i18n="st.y">Posizione verticale</span><input type="range" name="y" min="0.05" max="0.95" step="0.005"></label>
+              <label class="campo"><span data-i18n="st.lato">Ampiezza del modulo</span><input type="range" name="lato" min="0.06" max="0.6" step="0.005"></label>
+              <label class="campo"><span data-i18n="st.scala">Scala del modulo (cm)</span><input type="range" name="scala" min="10" max="150" step="1"><output data-out="scala"></output></label>
+              <label class="campo"><span data-i18n="st.rip">Ripetizione</span>
+                <select name="ripetizione">
+                  <option value="dritto" data-i18n="st.rip.1">Dritta</option>
+                  <option value="specchiato" data-i18n="st.rip.2">Specchiata</option>
+                  <option value="mezzo-passo" data-i18n="st.rip.3">A mezzo passo</option>
+                  <option value="singolo" data-i18n="st.rip.4">Modulo singolo</option>
+                </select></label>
+            </fieldset>
+            <fieldset>
+              <legend><span class="lav-n">2</span> <span data-i18n="st.f2">Materia e colore</span></legend>
+              <label class="campo"><span data-i18n="st.mat">Materiale</span>
+                <select name="materiale">
+                  <option value="jacquard" data-i18n="st.mat.1">Doppio tessuto di lana, come le tarànte</option>
+                  <option value="recupero" data-i18n="st.mat.2">Filati recuperati (lotto da documentare)</option>
+                  <option value="ritagli" data-i18n="st.mat.3">Ritagli di coperte (da documentare)</option>
+                </select></label>
+              <label class="campo"><span data-i18n="st.col">Colore</span>
+                <select name="colore">
+                  <option value="originali" data-i18n="st.col.0">Colori della foto</option>
+                  <option value="guado" data-i18n="st.col.1">Guado su lana grezza (simulazione)</option>
+                  <option value="ginestra" data-i18n="st.col.2">Ginestra su lana grezza (simulazione)</option>
+                  <option value="sambuco" data-i18n="st.col.3">Sambuco su lana grezza (simulazione)</option>
+                  <option value="guado-ginestra" data-i18n="st.col.4">Guado e ginestra (simulazione)</option>
+                </select></label>
+              <p class="tenue piccolo" data-studio-avviso data-i18n="st.avviso">Le tinture sono un'anteprima digitale, non un campione tintorio.</p>
+            </fieldset>
+            <fieldset>
+              <legend><span class="lav-n">3</span> <span data-i18n="st.f3">Forma</span></legend>
+              <div class="scelte-forma" role="group" aria-label="Forma" data-i18n-attr="aria-label:st.forma">
+                <button type="button" class="bottone-piccolo" data-forma="pannello" aria-pressed="true" data-i18n="st.pan">Pannello sospeso</button>
+                <button type="button" class="bottone-piccolo" data-forma="drappo" aria-pressed="false" data-i18n="st.dra">Drappo curvo</button>
+              </div>
+              <label class="campo"><span data-i18n="st.w">Larghezza (cm)</span><input type="range" name="larghezza" min="60" max="400" step="5"><output data-out="larghezza"></output></label>
+              <label class="campo"><span data-i18n="st.h">Altezza (cm)</span><input type="range" name="altezza" min="60" max="320" step="5"><output data-out="altezza"></output></label>
+            </fieldset>
+            <fieldset>
+              <legend><span class="lav-n">4</span> <span data-i18n="st.f4">Esportazione</span></legend>
+              <div class="azioni">
+                <button type="button" class="bottone-accento" data-studio-immagine data-i18n="st.png">Salva l'immagine</button>
+                <button type="button" class="bottone-piccolo" data-studio-scheda data-i18n="st.txt">Salva la scheda</button>
+              </div>
+              <p class="stato-lab" aria-live="polite" data-studio-stato></p>
+            </fieldset>
+          </form>
+          <div class="studio-vista" data-studio-vista tabindex="0" aria-label="Studio in 3D: l&#x27;opera accanto a una sagoma umana alta 170 cm. Trascina per girare." data-i18n-attr="aria-label:st.vista"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05: visita -->
+    <section id="visita" class="sezione">
+      <header class="sez-testa">
+        <p class="sez-num">04</p>
+        <h2 data-i18n="visita.titolo">Visita</h2>
+        <p class="sez-intro" data-i18n="visita.intro">Pubblichiamo solo informazioni confermate: orari e accessibilità arriveranno appena definiti. Per tutto il resto scrivici.</p>
+      </header>
+      <dl class="info">
+        <div><dt data-i18n="visita.dove">Dove</dt><dd data-i18n="visita.dove.p">Via Tintoria 1, Taranta Peligna (Chieti), nella valle dell'Aventino. <a href="https://www.google.com/maps/search/?api=1&amp;query=Via%20Tintoria%201%2C%20Taranta%20Peligna" target="_blank" rel="noopener">Apri la mappa</a></dd></div>
+        <div><dt data-i18n="visita.scrivi">Contatti</dt><dd><a href="mailto:museomerlino@gmail.com">museomerlino@gmail.com</a></dd></div>
+        <div><dt data-i18n="visita.online">Online, sempre aperto</dt><dd data-i18n="visita.online.p">La <a href="coperte.html">collezione</a>, il percorso <a href="saperi.html">Donne e saperi</a> e il <a href="#laboratorio">laboratorio</a> si visitano da qui.</dd></div>
+        <div><dt data-i18n="visita.res">Artisti e ricercatori</dt><dd data-i18n="visita.res.p">Per lavorare con l'archivio: <a href="arte.html#programma">il programma di residenze</a>.</dd></div>
+      </dl>
+    </section>
+
+  </main>
+
+  <dialog class="lente" data-lente data-i18n-attr="aria-label:ui.lente" aria-label="Foto ingrandita">
+    <button type="button" class="lente-chiudi" data-lente-chiudi data-i18n-attr="aria-label:ui.chiudi" aria-label="Chiudi">&#215;</button>
+    <img alt="">
+    <p class="lente-didascalia"></p>
+    <a class="bottone-accento lente-scarica" data-lente-scarica download hidden data-i18n="lab.scaricaPng">Scarica il PNG</a>
+  </dialog>
+
+  <footer class="piede">
+    <div class="piede-testa">
+      <div>
+        <p class="piede-nome">Museo della Coperta Abruzzese</p>
+        <p data-i18n="piede.ente">Associazione culturale, Taranta Peligna</p>
+        <p class="piede-contatti">Via Tintoria 1, Taranta Peligna (Chieti)<br><a href="mailto:museomerlino@gmail.com">museomerlino@gmail.com</a></p>
+        <p class="piede-identita" data-i18n="piede.identita">Arte contemporanea e patrimonio culturale della coperta abruzzese.</p>
+        <div class="lingue lingue-piede" role="group" aria-label="Lingua / Language">
+          <button type="button" data-lingua="it" aria-pressed="true">Italiano</button>
+          <button type="button" data-lingua="en" aria-pressed="false">English</button>
+        </div>
+      </div>
+      <nav class="piede-colonne" data-i18n-attr="aria-label:piede.mappa" aria-label="Mappa del sito">
+        <div>
+          <h2 class="piede-titolo" data-i18n="piede.g1">Il museo</h2>
+          <ul>
+            <li><a href="#museo-identita" data-i18n="pd.visione">Missione e visione</a></li>
+            <li><a href="museo.html" data-i18n="pd.museo">Chi siamo</a></li>
+            <li><a href="associazione.html" data-i18n="pd.assoc">Associazione e progetti</a></li>
+            <li><a href="#visita" data-i18n="piede.visita">Visita</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="piede-titolo" data-i18n="piede.g8">Collezione</h2>
+          <ul>
+            <li><a href="coperte.html" data-i18n="pd.coperte">Le coperte e chi le ha fatte</a></li>
+            <li><a href="archivio.html" data-i18n="pd.archivio">Esplora l'archivio</a></li>
+            <li><a href="lanificio.html" data-i18n="pd.lanificio">Il lanificio di Taranta</a></li>
+            <li><a href="lanificio.html#macchine" data-i18n="pd.macchine">Macchinari storici</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="piede-titolo" data-i18n="piede.g9">Donne e saperi</h2>
+          <ul>
+            <li><a href="saperi.html#rotte" data-i18n="pd.rotte">Rotte</a></li>
+            <li><a href="saperi.html#colori" data-i18n="pd.colori">Colori</a></li>
+            <li><a href="saperi.html#gesti" data-i18n="pd.gesti">Gesti</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="piede-titolo" data-i18n="piede.g3">Arte e residenze</h2>
+          <ul>
+            <li><a href="arte.html" data-i18n="pd.opere">Opere e ricerche</a></li>
+            <li><a href="arte.html#programma" data-i18n="pd.programma">Programma di residenze</a></li>
+            <li><a href="#laboratorio" data-i18n="pd.lab">Lab</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="piede-crediti">
+        <h2 class="piede-titolo" data-i18n="piede.note">Note</h2>
+        <p data-i18n="piede.sito">Coperte, frange, piante e cronologia in 3D sono ricostruzioni al computer a partire dalle fotografie della collezione. Carattere Archivo, licenza SIL OFL.</p>
+    </div>
+    <div class="frange" aria-hidden="true"></div>
+  </footer>
+</body>
+</html>
