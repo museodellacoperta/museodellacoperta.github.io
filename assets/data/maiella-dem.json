@@ -1,0 +1,17 @@
+{
+ "fonte": "Mapzen Terrain Tiles (formato Terrarium), Registry of Open Data on AWS: modello digitale del terreno da SRTM e altre fonti aperte",
+ "zoom": 12,
+ "griglia": [
+  256,
+  234
+ ],
+ "bbox": {
+  "ovest": 13.93,
+  "est": 14.4,
+  "sud": 41.9,
+  "nord": 42.22
+ },
+ "proiezione": "griglia regolare in longitudine e latitudine (WGS84)",
+ "unita": "metri, interi a 16 bit little-endian codificati in base64 (maiella-dem.txt), righe da nord a sud",
+ "creato": "2026-12-04"
+}

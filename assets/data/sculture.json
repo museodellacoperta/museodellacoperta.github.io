@@ -1,0 +1,98 @@
+{
+  "_nota": "Metadati delle fotografie usate per la scultura algoritmica. ritaglio = [x, y, larghezza, altezza] in frazioni della foto; orientamento = gradi per allineare le fasce del motivo in orizzontale; bande = tagli curati (frazioni dell'altezza del ritaglio) quando la lettura automatica confonde motivo, pieghe e ombre; seme = scelte deterministiche.",
+  "angeli": {
+    "src": "assets/img/foto/coperta-angeli.webp",
+    "titolo": "Angeli",
+    "credito": {
+      "it": "Foto: archivio del museo",
+      "en": "Photo: museum archive"
+    },
+    "ritaglio": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "orientamento": 0,
+    "bande": null,
+    "maxFasce": 7,
+    "regioni": {
+      "it": "Campo centrale a motivo ripetuto: file di angeli alternate a medaglioni",
+      "en": "Central field with a repeated motif: rows of angels alternating with medallions"
+    },
+    "seme": 1870
+  },
+  "telaio": {
+    "src": "assets/img/foto/dettaglio-telaio.webp",
+    "titolo": "Il tessuto sul telaio",
+    "credito": {
+      "it": "Foto: archivio del museo",
+      "en": "Photo: museum archive"
+    },
+    "ritaglio": [
+      0.2,
+      0.04,
+      0.44,
+      0.84
+    ],
+    "orientamento": 0,
+    "bande": [
+      0.36,
+      0.66
+    ],
+    "maxFasce": 5,
+    "regioni": {
+      "it": "Tessuto rosso e nero avvolto sul subbio, senza il pavimento e il rullo: le fasce seguono i giri del rotolo",
+      "en": "Red and black cloth wound on the beam, without the floor and the roller: the bands follow the turns of the roll"
+    },
+    "seme": 1269
+  },
+  "tarante": {
+    "src": "assets/img/foto/tarante.webp",
+    "titolo": "Coperte dell'archivio",
+    "credito": {
+      "it": "Foto: archivio del museo",
+      "en": "Photo: museum archive"
+    },
+    "ritaglio": [
+      0.12,
+      0.42,
+      0.88,
+      0.34
+    ],
+    "orientamento": 0,
+    "bande": [
+      0.3,
+      0.55,
+      0.78
+    ],
+    "maxFasce": 5,
+    "regioni": {
+      "it": "Coperte piegate una sull'altra: ogni fascia corrisponde a una coperta diversa",
+      "en": "Blankets folded on top of each other: each band is a different blanket"
+    },
+    "seme": 2019
+  },
+  "gialla": {
+    "src": "assets/img/foto/coperta-gialla.webp",
+    "titolo": "Ottagoni",
+    "credito": {
+      "it": "Foto: archivio del museo",
+      "en": "Photo: museum archive"
+    },
+    "ritaglio": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "orientamento": 0,
+    "bande": null,
+    "maxFasce": 6,
+    "regioni": {
+      "it": "Reticolo di ottagoni rossi con fiori blu su fondo giallo: fasce lette in automatico dalla ripetizione del motivo",
+      "en": "Lattice of red octagons with blue flowers on a yellow ground: bands read automatically from the repeat of the pattern"
+    },
+    "seme": 1966
+  }
+}
